@@ -1,0 +1,11 @@
+{"event_id":"E01","type":"lead.created","occurred_at":"2026-06-15T10:00:00+03:00","source":"vk","account":"1","external_id":"42"}
+{"event_id":"E01","type":"lead.created","occurred_at":"2026-06-15T10:00:00+03:00","source":"vk","account":"1","external_id":"42"}
+{"event_id":"E02","type":"lead.created","occurred_at":"2026-06-15T10:05:00+03:00","source":"vk","account":"2","external_id":"42"}
+{"event_id":"E03","type":"lead.created","occurred_at":"2026-06-15T10:10:00+03:00","source":"website","account":"main","external_id":"F1","visit_id":"V1"}
+{"event_id":"E04","type":"visit.created","occurred_at":"2026-06-15T10:09:00+03:00","source":"website","account":"main","external_id":"V1"}
+{"event_id":"E05","type":"booking.created","occurred_at":"2026-06-15T10:30:00+03:00","source":"crm","external_id":"B1","lead":{"source":"vk","account":"1","external_id":"42"},"house_nights":2}
+{"event_id":"E06","type":"payment.received","occurred_at":"2026-06-15T10:40:00+03:00","source":"crm","external_id":"P1","booking":{"source":"crm","external_id":"B1"},"payment_type":"prepayment"}
+{"event_id":"E06","type":"payment.received","occurred_at":"2026-06-15T10:40:00+03:00","source":"crm","external_id":"P1","booking":{"source":"crm","external_id":"B1"},"payment_type":"prepayment"}
+{"event_id":"E07","type":"payment.received","occurred_at":"2026-06-15T15:00:00+03:00","source":"crm","external_id":"P2","booking":{"source":"crm","external_id":"B1"},"payment_type":"balance"}
+{"event_id":"E08","type":"booking.created","occurred_at":"2026-06-15T11:00:00+03:00","source":"crm","external_id":"B2","lead":{"source":"vk","account":"2","external_id":"42"},"house_nights":1}
+{"event_id":"E09","type":"booking.cancelled","occurred_at":"2026-06-15T11:15:00+03:00","source":"crm","external_id":"B2"}
